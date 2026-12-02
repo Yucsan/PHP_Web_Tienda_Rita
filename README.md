@@ -253,7 +253,7 @@ Este proyecto consiste en un e-commerce completo para la artista peruana Rita Ca
 ### **Configuración**
 1. Clonar el repositorio
 2. Configurar base de datos en archivos de conexión
-3. Importar estructura de base de datos
+3. Importar `Base de datos SQL/loscuadrosderita_com_store_db.sql` (datos de prueba con correos ficticios; acceso de administrador: `admin@example.com` / `demo1234`; el resto de cuentas, `usuarioN@example.com`, usan la misma contraseña)
 4. Configurar servidor de correo para envío de emails
 5. Ajustar rutas en archivos de configuración
 

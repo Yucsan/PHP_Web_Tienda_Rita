@@ -1,5 +1,7 @@
 # Los Cuadros de Rita 🎨
 
+[English version](README.en.md)
+
 **E-commerce para la Artista Peruana Rita Cam**
 
 Un proyecto real de tienda online que sirve como galería de exposición y venta de cuadros, desarrollado con PHP7, MySQL y Bootstrap 5.
